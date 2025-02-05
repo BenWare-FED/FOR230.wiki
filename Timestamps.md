@@ -1,0 +1,1 @@
+Standard format:  YYYY-MM-DD hh:mm:ss in UTC
