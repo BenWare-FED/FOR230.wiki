@@ -1,5 +1,7 @@
 Similar to Most Recently Used(MRU) or Most Frequently Used(MFU) artifacts.
 
+Proves folder access
+
 List of MRU and MFU organized by application
 
 Jumplist items will remain even if the target is deleted
