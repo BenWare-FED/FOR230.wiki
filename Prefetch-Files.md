@@ -1,5 +1,7 @@
 Location: C:\Windows\Prefetch
 
+Proves file usage
+
 File extension is .PF
 
 Naming for prefetch files is APPLICATIONNAME.exe-hexidecimalhash.pf
